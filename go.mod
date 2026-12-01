@@ -4,10 +4,10 @@ go 1.26.0
 
 require (
 	github.com/miekg/dns v1.1.72
-	github.com/projectdiscovery/goflags v0.2.2
+	github.com/projectdiscovery/goflags v0.2.3
 	github.com/projectdiscovery/gologger v1.1.77
-	github.com/projectdiscovery/hmap v0.0.106
-	github.com/projectdiscovery/utils v0.11.16
+	github.com/projectdiscovery/hmap v0.0.107
+	github.com/projectdiscovery/utils v0.11.17
 )
 
 require (
