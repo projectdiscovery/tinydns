@@ -76,10 +76,10 @@ github.com/projectdiscovery/blackrock v0.0.4 h1:xFqk3gqbLDfJuqfpTer+rtwz3q7JLnz/
 github.com/projectdiscovery/blackrock v0.0.4/go.mod h1:ANUtjDfaVrqB453bzToU+YB4cUbvBRpLvEwoWIwlTss=
 github.com/projectdiscovery/goflags v0.2.5 h1:w9Y3PQS1e0A7+GqdnJ+D/BalFfTvHTZzxwadLy4vSRk=
 github.com/projectdiscovery/goflags v0.2.5/go.mod h1:2S18AoVEC/hhXQvX6UPCj1fzM/pgI1rRuspH6PIsf+A=
-github.com/projectdiscovery/gologger v1.1.80 h1:6p+cg3Kw9Y3BS22HW63jlOUQ3GiYgaMDKZ02PmvEmbs=
-github.com/projectdiscovery/gologger v1.1.80/go.mod h1:NbKMqx/EtveQxkQyDPCWteNwFFPdISgrQ0EOl/ax+0U=
-github.com/projectdiscovery/hmap v0.0.110 h1:gifZU2YYVKRsSRqPjUk8sGr1/TfS9niAgg5kOFTa+mA=
-github.com/projectdiscovery/hmap v0.0.110/go.mod h1:ecd/stlSJvlY76AG7Hhy/Tn6amvSMQhZxhkApOpSyP0=
+github.com/projectdiscovery/gologger v1.1.81 h1:Ii0HkShidtIPVdFD1DUwmgfMKX2qWV+PBx5aztpHoos=
+github.com/projectdiscovery/gologger v1.1.81/go.mod h1:cH7zHC9rEW+Fwmh+roHePvKvJsOJBl1xOA3J7a5kask=
+github.com/projectdiscovery/hmap v0.0.111 h1:AgAnb4v2iD7ffOTQ4dmHRb3sOyb13MOsUdgN3BRwdj8=
+github.com/projectdiscovery/hmap v0.0.111/go.mod h1:L/Wm+M3SM5QTDDhT/Lm383HWPmKNsF7TbhhmiDrmjUM=
 github.com/projectdiscovery/utils v0.12.2 h1:1QQdKgJn2MZ7qp4Liry9mfK4fsAj6uP55NCTBohg9q8=
 github.com/projectdiscovery/utils v0.12.2/go.mod h1:Ak/wyTMnCloIX4p5LWiIBuQH9ZKaxrqPNnbeNlXoQOw=
 github.com/saintfish/chardet v0.0.0-20230101081208-5e3ef4b5456d h1:hrujxIzL1woJ7AwssoOcM/tq5JjjG2yYOc8odClEiXA=
